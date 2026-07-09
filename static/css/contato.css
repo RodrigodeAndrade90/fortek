@@ -555,7 +555,12 @@ h2 {
 }
 
 .contact-grid--wide {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: minmax(170px, 0.78fr) minmax(330px, 1.45fr) minmax(230px, 1fr) minmax(250px, 1.1fr);
+}
+
+.contact-card-email p {
+    overflow-wrap: anywhere;
+    word-break: normal;
 }
 
 .contact-card-dark {
